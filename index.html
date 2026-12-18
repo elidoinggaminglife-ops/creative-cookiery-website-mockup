@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creative Cookiery · Custom Decorated Cookies in Blythewood, SC</title>
+<meta name="description" content="Custom decorated sugar cookies, paint-your-own cookies and homemade drop cookies, baked from scratch by Denise in Blythewood, SC. Pick up in Blythewood, delivery around Columbia for a fee.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;500;600;700&family=Kaushan+Script&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FFF8F4; --blush:#FBE3E6; --blush-2:#F6CCD3; --rose:#C9466E; --rose-2:#A8325A; --plum:#4A2340;
+  --ink:#2B2229; --ink-2:#4D424A; --muted:#7D6F78; --line:#F0DADF; --sage:#DDE9DF; --butter:#FFF0C9; --sky:#DCEBF5;
+  --r:18px;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --sans:'DM Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --script:'Kaushan Script','Brush Script MT',cursive;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em;color:var(--plum)}
+h2{font-size:clamp(32px,4vw,48px)}
+.script{font-family:var(--script);color:var(--rose);font-weight:400}
+.kicker{font-family:var(--script);color:var(--rose);font-size:24px;display:block;margin-bottom:6px}
+.lead{font-size:18px;color:var(--ink-2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s;white-space:nowrap;font-family:inherit}
+.btn:hover{transform:translateY(-1px)}
+.btn-rose{background:var(--rose);color:#fff}.btn-rose:hover{background:var(--rose-2)}
+.btn-line{border-color:var(--plum);color:var(--plum);background:transparent}.btn-line:hover{background:var(--plum);color:#fff}
+.btn-white{background:#fff;color:var(--plum)}
+
+/* notice */
+.notice{background:var(--plum);color:#F9E8EE;font-size:14px;text-align:center;padding:9px 16px}
+.notice b{color:#fff}
+
+/* header */
+header.site{position:sticky;top:0;z-index:40;background:rgba(255,248,244,.94);backdrop-filter:blur(10px) saturate(1.3);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:28px;height:78px}
+.logo{display:block;width:118px;mix-blend-mode:multiply}
+nav.main{display:flex;gap:24px;margin-left:auto}
+nav.main a{text-decoration:none;color:var(--ink-2);font-weight:500;font-size:15px}
+nav.main a:hover{color:var(--rose)}
+header.site .btn{padding:11px 18px;font-size:14.5px}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding-top:56px;padding-bottom:72px}
+.hero .tag{font-family:var(--script);color:var(--rose);font-size:28px;line-height:1.2}
+.hero h1{font-size:clamp(40px,5vw,64px);margin:10px 0 18px}
+.hero h1 em{font-style:italic;color:var(--rose)}
+.hero .lead{margin:0 0 28px;max-width:540px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.chips-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;color:var(--ink-2)}
+.pill svg{width:16px;height:16px;color:var(--rose);flex:none}
+.collage{display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:1fr 1fr;gap:14px;height:560px;position:relative}
+.collage figure{margin:0;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px -30px rgba(74,35,64,.5)}
+.collage figure img{width:100%;height:100%;object-fit:cover}
+.collage figure:first-child{grid-row:span 2}
+.collage .badge{position:absolute;left:-26px;bottom:34px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 18px 40px -20px rgba(74,35,64,.45);display:flex;gap:12px;align-items:center}
+.collage .badge b{font-family:var(--serif);font-size:30px;color:var(--rose);line-height:1}
+.collage .badge span{font-size:13.5px;color:var(--ink-2);line-height:1.35}
+
+/* products */
+section.blk{padding:90px 0}
+.sec-h{max-width:720px;margin-bottom:40px}
+.sec-h.center{text-align:center;margin-left:auto;margin-right:auto}
+.sec-h p{margin:14px 0 0;color:var(--ink-2);font-size:17.5px}
+.prods{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.prod{background:#fff;border-radius:24px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.prod:hover{transform:translateY(-3px);box-shadow:0 24px 40px -28px rgba(74,35,64,.45)}
+.prod .ph{aspect-ratio:4/3;overflow:hidden}
+.prod .ph img{width:100%;height:100%;object-fit:cover}
+.prod .bd{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.prod h3{font-size:26px}
+.prod p{margin:8px 0 18px;color:var(--muted);font-size:15px}
+.prod .price{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed var(--line);padding-top:14px}
+.prod .price b{font-family:var(--serif);font-size:28px;color:var(--rose)}
+.prod .price span{font-size:14px;color:var(--muted)}
+.prod .go{font-weight:600;color:var(--plum);font-size:14.5px}
+
+/* planner */
+.plan{background:var(--blush)}
+.plan-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:start}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{position:relative;padding:0 0 26px 64px;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--rose);font-family:var(--serif);font-weight:700;font-size:20px;display:grid;place-items:center;border:2px solid var(--blush-2)}
+.steps li::after{content:"";position:absolute;left:21px;top:48px;bottom:4px;width:2px;background:var(--blush-2)}
+.steps li:last-child::after{display:none}
+.steps h3{font-size:21px;margin-top:8px}
+.steps p{margin:4px 0 0;color:var(--ink-2);font-size:15.5px}
+.calc{background:#fff;border-radius:24px;padding:30px;box-shadow:0 30px 50px -36px rgba(74,35,64,.5);position:sticky;top:110px}
+.calc h3{font-size:26px}
+.calc p.s{margin:6px 0 18px;color:var(--muted);font-size:15px}
+.calc label{font-weight:600;font-size:14.5px;display:block;margin-bottom:6px}
+.calc input[type=date]{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--cream);color:var(--ink)}
+.out{margin-top:18px;display:grid;gap:10px}
+.out div{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;background:var(--cream);font-size:15px}
+.out b{font-family:var(--serif);font-size:18px;color:var(--plum);text-align:right}
+.out .warn{background:#FFF1E6;color:#8A4A12;display:none}
+.out .ok{background:var(--sage);color:#285B37;display:none}
+
+/* custom detail */
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.detail .pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.detail .pics img{border-radius:20px;aspect-ratio:1;object-fit:cover;width:100%}
+.detail .pics img:first-child{grid-column:span 2;aspect-ratio:16/10}
+.flavors{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 26px}
+.flavors span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:14px;color:var(--ink-2)}
+.flavors span.sig{background:var(--rose);border-color:var(--rose);color:#fff;font-weight:600}
+.ptable{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.ptable .row{display:grid;grid-template-columns:1fr auto;gap:16px;padding:18px 22px;border-bottom:1px solid var(--line)}
+.ptable .row:last-child{border-bottom:0}
+.ptable b{font-weight:700;font-size:16.5px;color:var(--plum)}
+.ptable .row p{margin:3px 0 0;font-size:14.5px;color:var(--muted)}
+.ptable .pr{font-family:var(--serif);font-weight:700;font-size:24px;color:var(--rose);white-space:nowrap}
+.ptable .pr small{font-family:var(--sans);font-weight:500;font-size:13px;color:var(--muted)}
+.fine{font-size:14px;color:var(--muted);margin-top:14px}
+
+/* printed */
+.printed{background:var(--plum);color:#F6E6EE;border-radius:30px;padding:48px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.printed h2{color:#fff}
+.printed .kicker{color:var(--blush-2)}
+.printed p{color:#EBD5DF;font-size:17px}
+.printed .imgs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.printed .imgs img{border-radius:18px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.printed ul{padding-left:18px;margin:16px 0 24px;color:#EBD5DF}
+
+/* pyo */
+.pyo{background:var(--butter)}
+.pyo-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
+.pyo-pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pyo-pics img{border-radius:20px;aspect-ratio:1;object-fit:cover;width:100%}
+.incl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+.incl div{background:#fff;border-radius:16px;padding:16px;text-align:center;font-size:14px;color:var(--ink-2)}
+.incl div b{display:block;font-family:var(--serif);font-size:18px;color:var(--plum);margin-bottom:2px}
+.designs{background:#fff;border-radius:22px;padding:22px}
+.designs-h{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.designs-h h3{font-size:22px}
+.designs-h .pr{font-family:var(--serif);font-weight:700;font-size:22px;color:var(--rose)}
+.dsearch{width:100%;font:inherit;font-size:15px;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--cream);margin-bottom:14px}
+.dlist{display:flex;flex-wrap:wrap;gap:7px;max-height:236px;overflow:auto;padding-right:4px}
+.dlist span{background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:5px 11px;font-size:14px}
+.dlist span.hide{display:none}
+.dcount{font-size:13px;color:var(--muted);margin-top:10px}
+
+/* drop */
+.drop{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:center}
+.drop img{border-radius:26px;width:100%;aspect-ratio:1;object-fit:cover}
+.flv{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin:18px 0 22px;padding:0;list-style:none}
+.flv li{display:flex;gap:10px;align-items:center;font-size:15.5px}
+.flv li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--rose);flex:none}
+.facts{display:flex;gap:12px;flex-wrap:wrap}
+
+/* gallery */
+.gallery-sec{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:28px}
+.filters button{font:inherit;font-weight:600;font-size:14.5px;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--cream);color:var(--ink-2);cursor:pointer}
+.filters button.on{background:var(--plum);border-color:var(--plum);color:#fff}
+.gal{columns:4;column-gap:14px}
+.gal figure{break-inside:avoid;margin:0 0 14px;border-radius:18px;overflow:hidden;position:relative}
+.gal figure img{width:100%}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.92);color:var(--plum);font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px}
+.gal figure.hide{display:none}
+.insta{text-align:center;margin-top:24px;color:var(--muted)}
+.insta a{color:var(--rose);font-weight:600}
+
+/* about */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.about .card{background:var(--blush);border-radius:30px;padding:44px;text-align:center}
+.about .card img{width:78%;margin:0 auto;mix-blend-mode:multiply}
+.about .card p{font-family:var(--script);color:var(--rose);font-size:26px;margin:10px 0 0}
+.about blockquote{margin:22px 0;padding:0 0 0 22px;border-left:3px solid var(--blush-2);font-family:var(--serif);font-size:21px;line-height:1.5;color:var(--plum);font-style:italic}
+.about .sig{font-family:var(--script);font-size:32px;color:var(--rose)}
+.press{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:10px 16px;border-radius:12px;background:#fff;border:1px solid var(--line);text-decoration:none;font-size:14.5px}
+.press b{color:var(--plum)}
+
+/* quote */
+.quote{background:var(--blush)}
+.quote-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+.qside h2{margin-bottom:14px}
+.qside .box{background:#fff;border-radius:20px;padding:22px;margin-top:22px}
+.qside .box h3{font-size:19px;margin-bottom:8px}
+.qside .box ul{margin:0;padding-left:18px;color:var(--ink-2);font-size:15px}
+.qside .box li{margin:4px 0}
+form.q{background:#fff;border-radius:26px;padding:32px;box-shadow:0 30px 60px -40px rgba(74,35,64,.5)}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fld{margin-bottom:16px}
+.fld label,.fld .lbl{display:block;font-weight:600;font-size:14.5px;margin-bottom:6px}
+.fld input:not([type=checkbox]),.fld textarea,.fld select{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--cream);color:var(--ink)}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:var(--rose);background:#fff}
+.fld small{display:block;color:var(--muted);font-size:13px;margin-top:5px}
+.items{display:flex;flex-wrap:wrap;gap:8px}
+.items label{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:14.5px;padding:9px 13px;border:1.5px solid var(--line);border-radius:12px;background:var(--cream);cursor:pointer;margin:0}
+.items input{accent-color:var(--rose)}
+.items label:has(input:checked){border-color:var(--rose);background:var(--blush)}
+.drop-zone{border:1.5px dashed var(--blush-2);border-radius:12px;padding:16px;text-align:center;color:var(--muted);font-size:14.5px;background:var(--cream);cursor:pointer;display:block}
+.drop-zone input{display:none}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--ink-2);margin:4px 0 20px}
+.check input{accent-color:var(--rose);margin-top:4px}
+.qwarn{display:none;background:#FFF1E6;color:#8A4A12;border-radius:12px;padding:10px 14px;font-size:14px;margin:-6px 0 16px}
+.sent{display:none;text-align:center;padding:30px 10px}
+.sent .script{font-size:44px}
+.sent p{color:var(--ink-2)}
+
+footer{background:var(--plum);color:#E7CFDA;padding:56px 0 40px}
+.fgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1.2fr;gap:30px}
+footer h4{font-family:var(--serif);color:#fff;font-size:18px;margin:0 0 12px;font-weight:600}
+footer a{color:#F6E6EE;text-decoration:none;display:block;margin:6px 0;font-size:15px}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .fl{background:#fff;border-radius:16px;padding:12px;width:150px}
+footer .fl img{mix-blend-mode:multiply}
+footer p{font-size:14.5px;margin:10px 0}
+.news{display:flex;gap:8px;margin-top:10px}
+.news input{flex:1;min-width:0;font:inherit;font-size:15px;padding:11px 14px;border-radius:999px;border:0}
+.news button{padding:11px 16px;font-size:14px}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:20px;font-size:13.5px;color:#C9AEBB;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.social{display:flex;gap:10px;margin-top:12px}
+.social a{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;margin:0}
+.social svg{width:18px;height:18px}
+
+.mbar{display:none}
+.show-sm{display:none}
+
+@media (max-width:1060px){
+  nav.main{display:none}
+  header.site .btn{margin-left:auto}
+  .hero .wrap,.plan-grid,.detail,.pyo-grid,.drop,.about,.quote-grid{grid-template-columns:1fr}
+  .printed{grid-template-columns:1fr;padding:34px}
+  .prods{grid-template-columns:1fr 1fr}
+  .gal{columns:3}
+  .calc{position:static}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .collage .badge{left:12px}
+}
+@media (max-width:760px){
+  html{scroll-padding-top:74px}
+  .wrap{padding:0 18px}
+  .notice{font-size:13px}
+  .hide-sm{display:none}.show-sm{display:inline}
+  header.site .wrap{height:64px}
+  .logo{width:92px}
+  header.site .btn{display:none}
+  header.site .wrap{justify-content:center}
+  .hero .wrap{padding-top:28px;padding-bottom:48px;gap:32px}
+  .hero .tag{font-size:23px}
+  .hero h1{font-size:38px}
+  .hero .lead{font-size:16.5px}
+  .ctas .btn{flex:1 1 auto}
+  .collage{height:390px;gap:10px}
+  .collage .badge{bottom:14px;padding:10px 14px}
+  .collage .badge b{font-size:24px}
+  section.blk{padding:62px 0}
+  .prods{grid-template-columns:1fr}
+  .incl{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .incl div{padding:12px 8px;font-size:12.5px}
+  .incl div b{font-size:15px}
+  .printed{padding:26px;border-radius:24px}
+  .gal{columns:2;column-gap:10px}
+  .gal figure{margin-bottom:10px}
+  .f2{grid-template-columns:1fr;gap:0}
+  form.q{padding:22px}
+  .calc{padding:22px}
+  .about .card{padding:30px}
+  .fgrid{grid-template-columns:1fr}
+  .flv{grid-template-columns:1fr 1fr;font-size:14.5px}
+  body{padding-bottom:76px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -10px 30px -12px rgba(74,35,64,.3)}
+  .mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;color:var(--plum);font-size:12.5px;font-weight:600;padding:7px 4px;border-radius:14px}
+  .mbar a:last-child{background:var(--rose);color:#fff;flex-direction:row;gap:8px;font-size:14.5px}
+  .mbar svg{width:20px;height:20px}
+}
+</style>
+</head>
+<body>
+
+<div class="notice"><b>Planning an event?</b> Custom cookies need at least <b>two weeks’ notice</b><span class="hide-sm"> · two dozen minimum · pick up in Blythewood, SC</span></div>
+
+<header class="site">
+  <div class="wrap">
+    <a href="#top" aria-label="Creative Cookiery home"><img class="logo" src="img/logo.jpg" alt="Creative Cookiery: art on a delicious cookie canvas" width="1100" height="723"></a>
+    <nav class="main">
+      <a href="#custom">Custom Cookies</a>
+      <a href="#pyo">Paint Your Own</a>
+      <a href="#drop">Drop Cookies</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#how">How to Order</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="btn btn-rose" href="#quote"><span class="hide-sm">Request a quote</span><span class="show-sm">Get a quote</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tag">Art on a delicious cookie canvas</span>
+      <h1>Custom cookies, <em>hand-decorated</em> for your celebration</h1>
+      <p class="lead">Sugar cookies made from scratch and iced by hand in Blythewood, SC, for baby showers, weddings, birthdays and businesses. Your idea and your colors, made for your date.</p>
+      <div class="ctas">
+        <a class="btn btn-rose" href="#quote">Request a quote</a>
+        <a class="btn btn-line" href="#gallery">See recent cookies</a>
+      </div>
+      <div class="chips-row">
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.4-9.3-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg>Baked from scratch</span>
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Pick up in Blythewood</span>
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Columbia delivery for a fee</span>
+      </div>
+    </div>
+    <div class="collage">
+      <figure><img src="img/lemon-baby-shower.jpg" alt="Lemon-themed baby shower cookies with onesies, lemons and a ‘Baby Wise’ plaque" width="1067" height="1100"></figure>
+      <figure><img src="img/bees-spring.jpg" alt="Bumblebee, beehive and daisy cookies" width="1100" height="1092"></figure>
+      <figure><img src="img/wedding-monogram.jpg" alt="A wedding dress cookie and a gold monogram cookie" width="1100" height="1056"></figure>
+      <div class="badge"><b>$65</b><span>per dozen<br>custom designs</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" style="padding-top:20px" id="menu">
+  <div class="wrap">
+    <div class="sec-h center">
+      <span class="kicker">What I bake</span>
+      <h2>Three ways to make it sweet</h2>
+    </div>
+    <div class="prods">
+      <a class="prod" href="#custom">
+        <div class="ph"><img src="img/baby-in-bloom.jpg" alt="‘Baby in Bloom’ cookies with a monogrammed onesie" loading="lazy"></div>
+        <div class="bd"><h3>Custom Sugar Cookies</h3><p>Designed around your event, theme and colors. Plus logo cookies and minis.</p>
+          <div class="price"><span>from <b>$65</b>/dozen</span><span class="go">Details →</span></div></div>
+      </a>
+      <a class="prod" href="#pyo">
+        <div class="ph"><img src="img/pyo-flowers-kit.jpg" alt="A paint-your-own flower cookie with a paint palette and brush" loading="lazy"></div>
+        <div class="bd"><h3>Paint Your Own</h3><p>A cookie canvas, a palette of edible paint and a brush. Perfect for parties.</p>
+          <div class="price"><span><b>$7</b> each</span><span class="go">39 designs →</span></div></div>
+      </a>
+      <a class="prod" href="#drop">
+        <div class="ph"><img src="img/drop-cookies.jpg" alt="Homemade drop cookies in Creative Cookiery packaging" loading="lazy"></div>
+        <div class="bd"><h3>Drop Cookies</h3><p>A little bit crispy, a little bit soft. Ten homemade flavors.</p>
+          <div class="price"><span>from <b>$32</b>/dozen</span><span class="go">Flavors →</span></div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="blk plan" id="how">
+  <div class="wrap">
+    <div class="plan-grid">
+      <div>
+        <div class="sec-h">
+          <span class="kicker">How ordering works</span>
+          <h2>From idea to pick-up in five steps</h2>
+        </div>
+        <ol class="steps">
+          <li><h3>Send a request</h3><p>Tell me your date, what you’d like and how many dozen. Inspiration photos help. I reply within 48 hours, excluding weekends and holidays.</p></li>
+          <li><h3>Get your quote</h3><p>Once your pick-up date is confirmed, we’ll talk through design details and I’ll send you a quote.</p></li>
+          <li><h3>Hold your date</h3><p>A 50% nonrefundable retainer books your date. Dates aren’t held until it’s paid.</p></li>
+          <li><h3>Pay the balance</h3><p>The rest is due one week before your pick-up date.</p></li>
+          <li><h3>Pick up and celebrate</h3><p>Pick up in Blythewood, SC, or arrange delivery around Columbia for a fee.</p></li>
+        </ol>
+      </div>
+      <div class="calc" aria-live="polite">
+        <h3>When should I order?</h3>
+        <p class="s">Pick your event date and see your key dates.</p>
+        <label for="ev">Event date</label>
+        <input type="date" id="ev">
+        <div class="out">
+          <div><span>Send your request by</span><b id="o-req">—</b></div>
+          <div><span>Balance due by</span><b id="o-bal">—</b></div>
+          <div class="ok" id="o-ok">You have time. Request a quote now to hold your spot.</div>
+          <div class="warn" id="o-warn">That’s less than two weeks away. Send a request anyway and I’ll let you know if I can fit it in.</div>
+        </div>
+        <a class="btn btn-rose" href="#quote" style="width:100%;margin-top:18px" id="calc-go">Request a quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="custom">
+  <div class="wrap">
+    <div class="detail">
+      <div class="pics">
+        <img src="img/duck-baby.jpg" alt="Duck, bottle and monogram baby shower cookies" loading="lazy">
+        <img src="img/basketball-birthday.jpg" alt="Basketball-themed birthday cookies with a number 2 and a jersey" loading="lazy">
+        <img src="img/little-cowboy.jpg" alt="‘Little Cowboy’ baby shower cookies with boots and a hat" loading="lazy">
+      </div>
+      <div>
+        <span class="kicker">Custom sugar cookies</span>
+        <h2>Designed for your day</h2>
+        <p class="lead" style="margin:14px 0 4px">My signature flavor is a <b>vanilla almond</b> sugar cookie, iced with my own royal icing recipe. Or choose another flavor:</p>
+        <div class="flavors">
+          <span class="sig">Vanilla almond (signature)</span><span>Blueberry orange</span><span>Chocolate</span><span>Cinnamon roll</span><span>Gingerbread</span><span>Oatmeal butterscotch</span><span>Orange cranberry</span><span>Pumpkin spice</span><span>Red velvet</span><span>Strawberry lemonade</span>
+        </div>
+        <div class="ptable">
+          <div class="row"><div><b>Basic design</b><p>Three cookie designs and three icing colors plus white. About 2.75–3.25" each.</p></div><span class="pr">$65 <small>/dozen</small></span></div>
+          <div class="row"><div><b>Logo &amp; photo cookies</b><p>Your logo or a favorite picture, printed right on the cookie.</p></div><span class="pr">$55 <small>/dozen</small></span></div>
+          <div class="row"><div><b>Minis</b><p>2" cookies in a single color to fill out your dessert table. Add-on to a full-size order.</p></div><span class="pr">$30 <small>/dozen</small></span></div>
+        </div>
+        <p class="fine">Two dozen minimum. Every cookie is individually heat sealed. Extra colors, intricate designs, lettering, airbrushing, metallic accents and custom packaging are quoted separately.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" style="padding-top:0">
+  <div class="wrap">
+    <div class="printed">
+      <div>
+        <span class="kicker">Logo cookies</span>
+        <h2>Your logo, on a cookie</h2>
+        <p style="margin-top:14px">Creative Cookiery has an FDA-approved cookie printer, so your business logo or a favorite photo can be printed right onto a fresh cookie.</p>
+        <ul>
+          <li>Customer and employee appreciation</li>
+          <li>Grand openings, anniversaries and retirements</li>
+          <li>Bridal showers, baby showers and graduations</li>
+        </ul>
+        <a class="btn btn-white" href="#quote">Quote my logo cookies · $55/dozen</a>
+      </div>
+      <div class="imgs">
+        <img src="img/printed-anniversary.jpg" alt="A church anniversary cookie printed with a drawing of the building" loading="lazy">
+        <img src="img/printed-gift-basket.jpg" alt="A gift basket of printed logo cookies" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk pyo" id="pyo">
+  <div class="wrap">
+    <div class="pyo-grid">
+      <div>
+        <span class="kicker">Paint your own</span>
+        <h2>Let your little Picasso loose</h2>
+        <p class="lead" style="margin-top:14px">A cookie canvas with the design of your choice, a palette of edible paint and a brush. Perfect for birthday parties, family gatherings or a rainy day.</p>
+        <div class="incl">
+          <div><b>1 cookie</b>Signature flavor</div>
+          <div><b>1 palette</b>FDA-approved colors</div>
+          <div><b>1 brush</b>Ready to paint</div>
+        </div>
+        <div class="pyo-pics">
+          <img src="img/pyo-flowers-painted.jpg" alt="A painted flower cookie" loading="lazy">
+          <img src="img/pyo-mandala.jpg" alt="A painted mandala cookie next to its paint palette" loading="lazy">
+        </div>
+        <p class="fine">Brushes are not intended for children under 3.</p>
+      </div>
+      <div class="designs">
+        <div class="designs-h"><h3>Everyday designs</h3><span class="pr">$7 each</span></div>
+        <input class="dsearch" id="ds" type="search" placeholder="Find a design: mermaid, tractor, unicorn…" aria-label="Search paint-your-own designs">
+        <div class="dlist" id="dlist">
+          <span>Angel Fish</span><span>Arabian Princess</span><span>Bass</span><span>Beach Ball Scene</span><span>Beast Princess</span><span>Birthday Cupcake</span><span>Box of Crayons</span><span>Capt USA</span><span>Clown Fish</span><span>Covered Tractor</span><span>Alien Crew</span><span>Cupcake</span><span>Duck w/ Umbrella</span><span>Fairy on Mushroom</span><span>Fire Dragon</span><span>Fire Truck</span><span>Green Baby Alien</span><span>Horse</span><span>Ice Cream Cone</span><span>Ice Princess</span><span>Mandala I</span><span>Mandala II</span><span>Man of Iron</span><span>Mermaid</span><span>Monster Truck</span><span>Mouse (male or female)</span><span>Peacock</span><span>Pirate Ship</span><span>Race Car</span><span>Tractor</span><span>Toucan</span><span>Train</span><span>Shark</span><span>Sea Turtle</span><span>Sitting Fairy</span><span>Spider Guy</span><span>Spring Flowers</span><span>Super Guy</span><span>Unicorn</span>
+        </div>
+        <p class="dcount" id="dcount">39 designs</p>
+        <img src="img/pyo-race-car.jpg" alt="A painted race car cookie" loading="lazy" style="border-radius:16px;margin-top:14px;aspect-ratio:16/9;object-fit:cover;width:100%">
+        <a class="btn btn-rose" href="#quote" style="width:100%;margin-top:16px" data-item="PYO Cookies">Order paint-your-own cookies</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="drop">
+  <div class="wrap">
+    <div class="drop">
+      <img src="img/drop-cookies.jpg" alt="Drop cookies wrapped in Creative Cookiery packaging" loading="lazy">
+      <div>
+        <span class="kicker">Drop cookies</span>
+        <h2>Homemade, by the dozen</h2>
+        <p class="lead" style="margin-top:14px">A little bit crispy and a little bit soft. A crowd pleaser for any occasion.</p>
+        <ul class="flv">
+          <li>Caramel Toffee</li><li>Chocolate Chip</li><li>Mint Chocolate Chip</li><li>Oatmeal</li><li>Oatmeal Raisin</li><li>Oatmeal White Chocolate &amp; Cranberry</li><li>S’Mores</li><li>Peanut Butter</li><li>Snickerdoodle</li><li>White Chocolate Macadamia Nut</li>
+        </ul>
+        <div class="facts">
+          <span class="pill"><b style="color:var(--rose)">$32</b>&nbsp;per dozen and up</span>
+          <span class="pill">One dozen minimum</span>
+          <span class="pill">Bagged or heat sealed</span>
+        </div>
+        <a class="btn btn-rose" href="#quote" style="margin-top:22px" data-item="Drop Cookies">Order drop cookies</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk gallery-sec" id="gallery">
+  <div class="wrap">
+    <div class="sec-h center">
+      <span class="kicker">Recent cookies</span>
+      <h2>A little inspiration</h2>
+      <p>Every custom set is designed around your event. Bring an idea, a theme or an invitation.</p>
+    </div>
+    <div class="filters" id="filters">
+      <button class="on" data-f="all">All</button>
+      <button data-f="baby">Baby showers</button>
+      <button data-f="wedding">Weddings</button>
+      <button data-f="birthday">Birthdays</button>
+      <button data-f="holiday">Holidays &amp; seasons</button>
+      <button data-f="business">Logo cookies</button>
+    </div>
+    <div class="gal" id="gal">
+      <figure data-t="baby"><img src="img/lemon-baby-shower.jpg" alt="Lemon baby shower cookies" loading="lazy"><figcaption>Baby shower</figcaption></figure>
+      <figure data-t="wedding"><img src="img/wedding-dress.jpg" alt="Wedding dress cookie" loading="lazy"><figcaption>Bridal shower</figcaption></figure>
+      <figure data-t="birthday"><img src="img/basketball-birthday.jpg" alt="Basketball birthday cookies" loading="lazy"><figcaption>Birthday</figcaption></figure>
+      <figure data-t="holiday"><img src="img/bees-spring.jpg" alt="Bee and daisy cookies" loading="lazy"><figcaption>Spring</figcaption></figure>
+      <figure data-t="baby"><img src="img/oh-baby.jpg" alt="‘Oh Baby’ cookie with a greenery wreath" loading="lazy"><figcaption>Baby shower</figcaption></figure>
+      <figure data-t="business"><img src="img/printed-anniversary.jpg" alt="Printed anniversary cookie" loading="lazy"><figcaption>Printed cookie</figcaption></figure>
+      <figure data-t="birthday"><img src="img/snowflake-first-birthday.jpg" alt="Snowflake first birthday cookies" loading="lazy"><figcaption>First birthday</figcaption></figure>
+      <figure data-t="wedding"><img src="img/wedding-favor.jpg" alt="Monogram wedding favor cookie with a navy bow" loading="lazy"><figcaption>Wedding favor</figcaption></figure>
+      <figure data-t="holiday"><img src="img/patriotic.jpg" alt="Patriotic cookie with red, white and blue ribbons" loading="lazy"><figcaption>Patriotic</figcaption></figure>
+      <figure data-t="baby"><img src="img/duck-baby.jpg" alt="Duck and bottle baby cookies" loading="lazy"><figcaption>Baby shower</figcaption></figure>
+      <figure data-t="birthday"><img src="img/star-birthday.jpg" alt="Star and number birthday cookies" loading="lazy"><figcaption>Birthday</figcaption></figure>
+      <figure data-t="holiday"><img src="img/ski-winter.jpg" alt="Ski and winter-themed cookies" loading="lazy"><figcaption>Winter</figcaption></figure>
+      <figure data-t="baby"><img src="img/little-cowboy.jpg" alt="Little cowboy baby shower cookies" loading="lazy"><figcaption>Baby shower</figcaption></figure>
+      <figure data-t="wedding"><img src="img/wedding-monogram.jpg" alt="Wedding dress and monogram cookies" loading="lazy"><figcaption>Wedding</figcaption></figure>
+      <figure data-t="birthday"><img src="img/rocket-favors.jpg" alt="Rocket favor cookies with black bows" loading="lazy"><figcaption>Party favors</figcaption></figure>
+      <figure data-t="baby"><img src="img/baby-in-bloom.jpg" alt="Baby in Bloom cookies" loading="lazy"><figcaption>Baby shower</figcaption></figure>
+      <figure data-t="business"><img src="img/printed-gift-basket.jpg" alt="Gift basket of printed cookies" loading="lazy"><figcaption>Logo cookies</figcaption></figure>
+    </div>
+    <p class="insta">See the newest sets on <a href="https://www.instagram.com/creativecookiery" target="_blank" rel="noopener">Instagram @creativecookiery</a></p>
+  </div>
+</section>
+
+<section class="blk" id="about">
+  <div class="wrap">
+    <div class="about">
+      <div class="card">
+        <img src="img/logo.jpg" alt="Creative Cookiery logo" loading="lazy">
+        <p>Baked with love</p>
+      </div>
+      <div>
+        <span class="kicker">Meet the baker</span>
+        <h2>Hi, I’m Denise</h2>
+        <blockquote>“Late night Instagram scrolling and a sweet tooth led to my obsession with decorated sugar cookies. There’s just something so therapeutic about releasing your creativity on a delicious cookie canvas!”</blockquote>
+        <p class="lead" style="font-size:17px">My cookies are made from scratch using only fresh, quality ingredients. I’ve personally tested and perfected each recipe, and I take every precaution to prepare them with care.</p>
+        <span class="sig">Denise</span><br>
+        <a class="press" href="https://southcarolinavoyager.com/interview/daily-inspiration-meet-denise-maracich/" target="_blank" rel="noopener"><span>📰</span><span>As featured in <b>South Carolina Voyager</b></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk quote" id="quote">
+  <div class="wrap">
+    <div class="quote-grid">
+      <div class="qside">
+        <span class="kicker">Let’s make cookies</span>
+        <h2>Request a quote</h2>
+        <p class="lead" style="font-size:17px">I’d love to create cookies for your special event! Send the details and I’ll reply within 48 hours, excluding weekends and holidays.</p>
+        <div class="box">
+          <h3>Good to know</h3>
+          <ul>
+            <li>At least two weeks’ notice for custom cookies</li>
+            <li>Two dozen minimum for custom decorated cookies; one dozen for drop cookies</li>
+            <li>Local orders only: pick up in Blythewood, SC</li>
+            <li>Delivery around Columbia can be arranged for a fee</li>
+          </ul>
+        </div>
+      </div>
+      <form class="q" id="qform" novalidate>
+        <div id="qfields">
+          <div class="f2">
+            <div class="fld"><label for="q-name">Name</label><input id="q-name" required autocomplete="name"></div>
+            <div class="fld"><label for="q-email">Email</label><input id="q-email" type="email" required autocomplete="email"></div>
+          </div>
+          <div class="fld"><span class="lbl">What would you like?</span>
+            <div class="items">
+              <label><input type="checkbox" value="Custom Decorated Cookies" checked> Custom decorated</label>
+              <label><input type="checkbox" value="Logo Cookies"> Logo cookies</label>
+              <label><input type="checkbox" value="PYO Cookies"> Paint your own</label>
+              <label><input type="checkbox" value="Drop Cookies"> Drop cookies</label>
+              <label><input type="checkbox" value="Minis"> Minis</label>
+            </div>
+          </div>
+          <div class="f2">
+            <div class="fld"><label for="q-date">Date of event</label><input id="q-date" type="date" required></div>
+            <div class="fld"><label for="q-pick">Desired pick-up date</label><input id="q-pick" type="date"></div>
+          </div>
+          <div class="qwarn" id="q-warn">Heads up: that’s less than two weeks away. Send it anyway and I’ll let you know if I can fit it in.</div>
+          <div class="fld"><label for="q-qty">How many dozen?</label><input id="q-qty" type="number" min="1" step="1" placeholder="2"><small>Two dozen minimum for custom decorated cookies.</small></div>
+          <div class="fld"><label for="q-msg">Tell me about your event</label><textarea id="q-msg" rows="3" placeholder="Theme, colors, names or wording, anything you have in mind"></textarea></div>
+          <div class="fld"><label class="drop-zone" id="dz">📎 Add an inspiration photo (optional)<input type="file" accept="image/*" id="q-file"></label></div>
+          <label class="check"><input type="checkbox" checked> Add me to the email list for news, promotions and cookie decorating classes.</label>
+          <button class="btn btn-rose" type="submit" style="width:100%">Send my request</button>
+        </div>
+        <div class="sent" id="sent">
+          <span class="script">Thank you!</span>
+          <p>Your request is on its way to Denise. Expect a reply within 48 hours, excluding weekends and holidays.</p>
+          <p style="font-size:13px;color:var(--muted)">(Mockup: this form doesn’t send yet.)</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="fl"><img src="img/logo.jpg" alt="Creative Cookiery" loading="lazy"></div>
+        <p>Custom decorated cookies baked from scratch in Blythewood, SC.</p>
+      </div>
+      <div>
+        <h4>Cookies</h4>
+        <a href="#custom">Custom sugar cookies</a>
+        <a href="#custom">Logo cookies</a>
+        <a href="#pyo">Paint your own</a>
+        <a href="#drop">Drop cookies</a>
+      </div>
+      <div>
+        <h4>Ordering</h4>
+        <a href="#how">How it works</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#quote">Request a quote</a>
+        <a href="#about">About Denise</a>
+      </div>
+      <div>
+        <h4>Cookie classes &amp; news</h4>
+        <p>Interested in a cookie decorating class? Join the list to hear first.</p>
+        <form class="news" onsubmit="this.innerHTML='<p style=&quot;margin:0;color:#fff&quot;>You’re on the list! (mockup)</p>';return false"><input type="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-rose" type="submit">Join</button></form>
+        <div class="social">
+          <a href="https://www.instagram.com/creativecookiery" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/creativecookiery" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v7h4v-7h3l1-4h-4V8z"/></svg></a>
+          <a href="https://www.pinterest.com/CreativeCookiery" target="_blank" rel="noopener" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M11 8.5c3-1 5.5.6 5 3.3-.4 2.4-2.6 3.5-4.2 2.6M11.5 10 9 21"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="copy"><span>© <span id="yr">2026</span> Creative Cookiery, LLC. All rights reserved.</span><span>Pick up in Blythewood, SC · Delivery around Columbia for a fee</span></div>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a href="#gallery"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Gallery</a>
+  <a href="#menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>Prices</a>
+  <a href="#quote"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H5.2L4 17.2z"/></svg>Get a quote</a>
+</nav>
+
+<script>
+(function(){
+  var DAY=864e5;
+  function today(){var d=new Date();d.setHours(0,0,0,0);return d}
+  function parse(v){if(!v)return null;var p=v.split('-');return new Date(+p[0],+p[1]-1,+p[2])}
+  function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+  function nice(d){return d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})}
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  var qd=document.getElementById('q-date'),qw=document.getElementById('q-warn');
+  function checkQ(){var d=parse(qd.value);qw.style.display=(d&&d-today()<14*DAY)?'block':'none'}
+  // Order-date planner
+  var ev=document.getElementById('ev');
+  ev.min=iso(today());
+  function calc(){
+    var d=parse(ev.value),req=document.getElementById('o-req'),bal=document.getElementById('o-bal'),ok=document.getElementById('o-ok'),w=document.getElementById('o-warn');
+    if(!d){req.textContent=bal.textContent='—';ok.style.display=w.style.display='none';return}
+    var r=new Date(d-14*DAY),b=new Date(d-7*DAY),late=r<today();
+    req.textContent=late?'As soon as possible':nice(r);
+    bal.textContent=nice(b<today()?today():b);
+    ok.style.display=late?'none':'block';w.style.display=late?'block':'none';
+    document.getElementById('q-date').value=ev.value;checkQ();
+  }
+  ev.addEventListener('input',calc);
+  var sample=new Date(today().getTime()+30*DAY);ev.value=iso(sample);calc();
+
+  // Paint-your-own design search
+  var ds=document.getElementById('ds'),items=[].slice.call(document.querySelectorAll('#dlist span')),dc=document.getElementById('dcount');
+  ds.addEventListener('input',function(){var v=ds.value.trim().toLowerCase(),n=0;items.forEach(function(s){var ok=!v||s.textContent.toLowerCase().indexOf(v)>-1;s.classList.toggle('hide',!ok);if(ok)n++});dc.textContent=v?(n?n+' matching design'+(n>1?'s':''):'No match. Ask about a custom design!'):'39 designs'});
+
+  // Gallery filter
+  var btns=[].slice.call(document.querySelectorAll('#filters button')),figs=[].slice.call(document.querySelectorAll('#gal figure'));
+  btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.toggle('on',x===b)});var f=b.dataset.f;figs.forEach(function(g){g.classList.toggle('hide',f!=='all'&&g.dataset.t!==f)})})});
+
+  // Buttons that preselect an item in the quote form
+  document.querySelectorAll('[data-item]').forEach(function(a){a.addEventListener('click',function(){var v=a.dataset.item;document.querySelectorAll('.items input').forEach(function(c){c.checked=(c.value===v)})})});
+
+  // Quote form
+  qd.min=iso(today());
+  qd.addEventListener('input',checkQ);
+  document.getElementById('q-file').addEventListener('change',function(e){var f=e.target.files[0];if(f)document.getElementById('dz').firstChild.textContent='📎 '+f.name+' '});
+  document.getElementById('qform').addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('q-name'),m=document.getElementById('q-email'),bad=false;
+    [n,m,qd].forEach(function(el){var ok=el.value&&(el.type!=='email'||/\S+@\S+\.\S+/.test(el.value));el.style.borderColor=ok?'':'#C9466E';if(!ok)bad=true});
+    if(bad)return;
+    document.getElementById('qfields').style.display='none';document.getElementById('sent').style.display='block';
+  });
+})();
+</script>
+</body>
+</html>
